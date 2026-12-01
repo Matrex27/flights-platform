@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["integration: pruebas que requieren Databricks"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["notebooks"]
