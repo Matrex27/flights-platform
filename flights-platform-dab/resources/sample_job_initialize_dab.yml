@@ -1,0 +1,12 @@
+resources:
+  jobs:
+    sample_job_dab_inintialize:
+      name: sample_job_dab_inintialize
+      tasks:
+        - task_key: sample_job_initialize-dab
+          notebook_task:
+            notebook_path: ../notebooks/sample_job.ipynb
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
